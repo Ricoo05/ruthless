@@ -19,6 +19,7 @@ Node.js 24, built-in SQLite, and dependency-free browser JavaScript. The maintai
 - Document intake, assessments, verification tasks, corrections, review history, and a documented public portfolio demo.
 - Verified on GitHub main at `29c4f84a6d7dbd1f528b6b098c82ff391da5ab8c`.
 - All four GitHub Actions jobs and 415 local tests passed.
+- The publication update pins patched `tar` and `semver` versions in the optional semantic runtime.
 
 ## In progress
 
